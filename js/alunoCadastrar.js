@@ -14,15 +14,20 @@ async function enviaFormulario() {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
-            },  
+            },
             body: JSON.stringify(alunoDTO)
         });
-    
-        if(!respostaServidor.ok) {
-            throw new Error("Erro ao enviar os dados para o servidor. Entre em contato com o administrador do sistema.");
+
+        if (respostaServidor.ok) {
+            alert("Aluno cadastrado com sucesso!");
+            window.location('/listar-aluno.html');
+            return;
         }
-    
-        alert("Aluno cadastrado com sucesso!");
+
+        alert('erro na consulta');
+        console.log('erro na consulta');
+        throw new Error("Erro ao enviar os dados para o servidor. Entre em contato com o administrador do sistema.");
+
     } catch (error) {
         console.log(error);
         alert(`Erro ao se comunicar com o servidor. ${error}`);

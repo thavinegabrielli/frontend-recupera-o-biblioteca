@@ -1,12 +1,12 @@
-document.getElementById("Entrelinhas").style.fontSize = "30px";
+document.getElementById("Virtuário").style.fontSize = "30px";
 
 function cute() {
-    document.getElementById("Entrelinhas").textContent = "Entre Linhas";
+    document.getElementById("Virtuário").textContent = "Virtuário";
 }
 
 function achou() {
-    document.getElementById("Entrelinhas").textContent = "Bem-vindo(a) a biblioteca Entre Linhas!";
+    document.getElementById("Virtuário").textContent = "Bem-vindo(a) a biblioteca Virtuario!";
 }
 
-document.getElementById("Entrelinhas").addEventListener("mouseout", cute);
-document.getElementById("Entrelinhas").addEventListener("mouseover", achou);
+document.getElementById("Virtuário").addEventListener("mouseout", cute);
+document.getElementById("Virtuário").addEventListener("mouseover", achou);
